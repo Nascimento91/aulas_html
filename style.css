@@ -3,18 +3,27 @@
 *{ 
     background-color: rgb(42, 151, 165);
     font-family: 'Open Sans', sans-serif;
-}
 
-#img-flor.pmg{
-    opacity: 0.5;
-}
-#img-flor.pmg{
-    opacity: 1;
-}
+
 nav {
     background-color: beige;
     padding: 1rem;
     position: sticky;
     top: 0;
+    display: flex;
+    justify-content: end;
 }
 
+.pai-flex{
+    background-color: azure;
+    width: 50px;
+    right: 50px;
+    border: 3px; solid color:
+}
+.cabeçalho, .rodape {
+    background-color: aqua;
+    color: antiquewhite;
+}
+.lateral{
+    background-color: azure;
+}
